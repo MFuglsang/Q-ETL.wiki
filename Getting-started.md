@@ -36,7 +36,6 @@ QGIS_ini_Path is a little more tricky. it is found in the root of your default u
 
 
 \
-\
 "QGIS_ini_Path":"C:/Users/xxxxx/AppData/Roaming/QGIS/QGIS3/profiles/default/QGIS/QGIS3.ini"
 
 
