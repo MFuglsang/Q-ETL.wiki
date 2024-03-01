@@ -58,10 +58,16 @@ Open and examine the content of the file - there is not much in it yet:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/py_boilerplate.png"> 
 
+\
+Let's keep the file open, we will use it in a short while, we just have one more file to modify before we can start to code the ETL job.
 
-
-
+\
 ### Step 4 - The project cmd file.
+
+Go to the root folder of the application, and locate the file boilerplate.cmd. Make a copy of this file, and rename it to MyProject.cmd
+Open this new .cmd file:
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd2.png"> 
 
 
 
