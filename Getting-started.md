@@ -41,5 +41,18 @@ QGIS_ini_Path is a little more tricky. it is found in the root of your default u
 \
 "QGIS_ini_Path":"C:/Users/xxxxx/AppData/Roaming/QGIS/QGIS3/profiles/default/QGIS/QGIS3.ini"
 
+\
+The last two mandatory parameters are the temp and log directories. These are used for system outputs.
+These can be any folder, in this example we will put both into c:/temp:
+
+"logdir" : "c:/temp/",\
+"TempFolder" : "c:/temp/",
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_filled.png"> 
+
+\
+
+
+
 
 
