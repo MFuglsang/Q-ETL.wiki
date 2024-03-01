@@ -69,6 +69,15 @@ Open this new .cmd file:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd2.png"> 
 
+\
+We need to fill in both the missing parameters: The path to python-qgis.bat, and the path to the MyProject.py file we created in the previous step.
+Again depending on how you have made your QGIS installation, the path to python-qgis.bat is different. In a OSGEO4W installation, it is in the OSGEO4W\bin folder. In a standalone QGIS installation, it is in QGIS\bin. The path to the MyProject.py depends on where you have placed your project.
+Fill out the file:
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd3.png"> 
+
+
+
+
 
 
 
