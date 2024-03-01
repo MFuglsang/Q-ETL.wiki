@@ -14,18 +14,18 @@ When it is unziped, you will have a folder like this :
 The first step we need to do, is to go through process of creating the settings.json file in the root.
 Make a copy of the file settings_template.json, and rename it to settings json. 
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings.png"> 
-
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings.png">
+\ 
 Open the settings.json file in a text editor, at you will see:
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_template.png" width="50%" height="50%"> 
-
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_template.png" width="50%" height="50%">
+\
 The first 5 elements are required - if they are not set correctly, the application will not run.
 
 Qgs_PrefixPath and QGIS_Plugin_Path can be derived from the same location - the location of your QGIS installation. Depending how you have installed QGIS, this path may be placed in different locations. When you have found it, navigate to the plugin folder like this:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qgis settings.png"> 
-
+\
 Both can be derived from this location:\
 "Qgs_PrefixPath":"C:/App/OSGeo4W/apps/qgis"\
 "QGIS_Plugin_Path":"C:/App/OSGeo4W/apps/qgis/python/plugins"
