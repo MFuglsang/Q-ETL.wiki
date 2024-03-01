@@ -53,6 +53,13 @@ Now the settings file is completed with required data.
 
 \
 ### Step 3 - The python project file.
+Navigate to the python folder, and locate the file boilerplate.py. Make a copy of this file, and rename it to MyProject.py
+Open and examine the content of the file - there is not much in it yet:
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/py_boilerplate.png"> 
+
+
+
 
 ### Step 4 - The project cmd file.
 
