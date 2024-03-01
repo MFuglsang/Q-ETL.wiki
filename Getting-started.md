@@ -30,5 +30,9 @@ Both can be derived from this location:\
 "Qgs_PrefixPath":"C:/App/OSGeo4W/apps/qgis"\
 "QGIS_Plugin_Path":"C:/App/OSGeo4W/apps/qgis/python/plugins"
 
+QGIS_ini_Path is a little more tricky. it is found in the root of your default userprofile in QGIS. To fetch it the easiest way, open QGIS, open the Python promt and type: _print(QSettings().fileName())_
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qsettings.png"> 
+
 
 
