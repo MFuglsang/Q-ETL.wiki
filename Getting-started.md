@@ -1,6 +1,8 @@
 This guide will show you how to set up and configure QGIS ETL to run jobs.
 At the end, the system will be configured to run a simple job, performing an ETL task - loading, manipulating and writing data.
 
+## Setup
+
 ### Step 1 - unzip 
 Head over to the repo, and fetch latest release. This will download a zip file. 
 This will get you a zipfile containing the application. Unzip this archive where you want to have it your system.
@@ -78,7 +80,7 @@ Fill out the file:
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd3.png"> 
 
 
-
+## Development
 
 
 
