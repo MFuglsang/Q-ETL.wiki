@@ -15,3 +15,5 @@ The first step we need to do, is to go through process of creating the settings.
 Make a copy of the file settings_template.json, and rename it to settings json. 
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings.png"> 
+Open the settings.json file in a text editor, at you will see:
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_template.png" width="75%" height="75%"> 
