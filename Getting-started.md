@@ -1,19 +1,19 @@
 This guide will show you how to set up and configure QGIS ETL to run jobs.
-At the end, the system will be configured to run a simple job, performing an ETL task - loading, manipulating and writing data.
+At the end, the system will be configured to run a simple job, performing an ETL task - loading, manipulating, and writing data.
 
 ## Setup
 
 ### Step 1 - unzip 
-Head over to the repo, and fetch latest release. This will download a zip file. 
-This will get you a zipfile containing the application. Unzip this archive where you want to have it your system.
+Head over to the repo, and fetch the latest release. This will download a zip file. 
+This will get you a zip file containing the application. Unzip this archive where you want to have it in your system.
 - We will place it in c:/Apps for this guide.
 
-When it is unziped, you will have a folder like this : 
+When it is unzipped, you will have a folder like this : 
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/unpack.png" width="75%" height="75%"> 
 
 ### Step 2 - settings.json
-The first step we need to do, is to go through process of creating the settings.json file in the root.
+The first step we need to do is to go through the process of creating the settings.json file in the root.
 Make a copy of the file settings_template.json, and rename it to settings json. 
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings.png">
@@ -35,7 +35,7 @@ Both can be derived from this location:\
 "Qgs_PrefixPath":"C:/App/OSGeo4W/apps/qgis"\
 "QGIS_Plugin_Path":"C:/App/OSGeo4W/apps/qgis/python/plugins"
 
-QGIS_ini_Path is a little more tricky. it is found in the root of your default userprofile in QGIS. To fetch it the easiest way, open QGIS, open the Python promt and type: _print(QSettings().fileName())_
+QGIS_ini_Path is a little more tricky. it is found in the root of your default user-profile in QGIS. To fetch it the easiest way, open QGIS, open the Python prompt and type: _print(QSettings().fileName())_
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qsettings.png"> 
 
@@ -45,12 +45,12 @@ QGIS_ini_Path is a little more tricky. it is found in the root of your default u
 
 \
 The last two mandatory parameters are the temp and log directories. These are used for system outputs.
-These can be any folder, in this example we will put both into c:/temp:
+These can be any folder, in this example, we will put both into c:/temp:
 
 "logdir" : "c:/temp/",\
 "TempFolder" : "c:/temp/",
 
-Now the settings file is completed with required data.
+Now the settings file is completed with the required data.
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_filled.png"> 
 
 \
@@ -78,6 +78,9 @@ Fill out the file:
 
 \
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd3.png"> 
+
+\
+Now, the project is configuret to run the project file MyProject.py - and we will now turn our focus on developing our ETL model
 
 
 ## Development
