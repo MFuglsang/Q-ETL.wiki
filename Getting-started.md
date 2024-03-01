@@ -48,10 +48,13 @@ These can be any folder, in this example we will put both into c:/temp:
 "logdir" : "c:/temp/",\
 "TempFolder" : "c:/temp/",
 
+Now the settings file is completed with required data.
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_filled.png"> 
 
 \
+### Step 3 - The python project file.
 
+### Step 4 - The project cmd file.
 
 
 
