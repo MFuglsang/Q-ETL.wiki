@@ -33,7 +33,8 @@ Both can be derived from this location:\
 QGIS_ini_Path is a little more tricky. it is found in the root of your default userprofile in QGIS. To fetch it the easiest way, open QGIS, open the Python promt and type: _print(QSettings().fileName())_
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qsettings.png"> 
-<br>  
+\
+\
 "QGIS_ini_Path":"C:/Users/xxxxx/AppData/Roaming/QGIS/QGIS3/profiles/default/QGIS/QGIS3.ini"
 
 
