@@ -26,7 +26,9 @@ Qgs_PrefixPath and QGIS_Plugin_Path can be derived from the same location - the 
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qgis settings.png"> 
 
-
+Both can be derived from this location:
+"Qgs_PrefixPath":"C:/App/OSGeo4W/apps/qgis"
+"QGIS_Plugin_Path":"C:/App/OSGeo4W/apps/qgis/python/plugins"
 
 
 
