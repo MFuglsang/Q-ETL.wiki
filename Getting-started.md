@@ -8,7 +8,7 @@ This will get you a zipfile containing the application. Unzip this archive where
 
 When it is unziped, you will have a folder like this : 
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/unpack.png"> 
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/unpack.png" width="50%" height="50%"> 
 
 ### Step 2 - settings.json
 The first step we need to do, is to go through process of creating the settings.json file in the root.
