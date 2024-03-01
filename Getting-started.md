@@ -1,1 +1,1 @@
-![](../ressources/images/logo.png)
+[[https://github.com/MFuglsang/QGIS_ETL/ressources/logo.png|alt=octocat]]
