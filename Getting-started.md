@@ -13,6 +13,5 @@ When it is unziped, you will have a folder like this :
 ### Step 2 - settings.json
 The first step we need to do, is to go through process of creating the settings.json file in the root.
 Make a copy of the file settings_template.json, and rename it to settings json. 
-\
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings.png"> 
