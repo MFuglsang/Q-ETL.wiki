@@ -115,6 +115,14 @@ From the boilerplate, the code is empty:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode1.png" width="50%" height="50%"> 
 
+\
+We can try and run the code as it is, and verify that all configuration is correct, and see how that program executes.
+Go to the root folder of your project, and run the MyProject.cmd file. This will open a terminal window, which reports the execution progress.
+When it finishes, go to the folder that was specified as LogPath in the config, and locate the new log file from this run. It has the project name and timestamp in the filename.
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/dryrun_log.png"> 
+
+
 
 
 
