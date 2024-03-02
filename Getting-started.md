@@ -126,13 +126,35 @@ When it finishes, go to the folder that was specified as LogPath in the config, 
 This is the basic format of the log file generated on each run. It validates the configuration, examines the environment and operating system, and finally, it starts to execute the script - which in this case is empty.
 Now we have confirmed that the boilerplates and configuration of our project are valid, and we can build the code to manage the data.
 
-The process has three steps:
+The process has three steps: Load, reproject and write.
 
-    1. Load data
-    2. Reproject data
-    3. write data
-
+\
 1. Load data
+The code is structured in classes - the three main ones are going to be used her. First we create a reader, by invoking the Input_Reader class:
+Then, we construct our input layer, by calling the 'wfs' method on our reader. By calling this method, we are going to give it just one parameter - the URI that we constructed in QGIS. we assign the output layer to a variable, in this case we call it wfslayer, for easy readability of this example. 
+```
+reader = Input_Reader
+wfslayer = reader.wfs("srsname='EPSG:25832' typename='fynbus:stops' url='https://geofyn.admin.gc2.io/wfs/geofyn/fynbus/25832'")
+```
+
+\
+Next, we must do the reprojection of the data from EPSG:25832 to EPSG:4326. for this, we will create a worker, which will be able to perform operations on layers. This is based on the Worker class. QGIS knows the ESPSG code of the layer, so all we need to specify is the target code (we omit the 'EPSG:', so it is only an input integer here...)
+```
+worker = Worker
+reprojectedlayer = worker.reproject(wfslayer, 4326)
+```
+
+\
+Finally, we will write our reprojected layer to a Geopackage file. For this, we will use our Output_writer class.
+On the writer, we will call the 'geopackage' method, which takes four arguments: Layer to write, layername in the geopackage, the geopackage file to write to, and an option to overwrite the Geopackage.
+```
+writer = Output_Writer
+writer.geopackage(reprojectedlayer,'Busstops','c:/temp/fynbus.gpkg',true)
+```
+
+\
+Now, the code looks like this:
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode2.png"> 
 
 
 
