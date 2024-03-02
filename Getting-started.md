@@ -105,7 +105,7 @@ The string we are going to use as URI is:
 ```
 "srsname='EPSG:25832' typename='fynbus:stops' url='https://geofyn.admin.gc2.io/wfs/geofyn/fynbus/25832'"
 ``` 
-
+As you can see, it copies right out of QGIS...
 
 
 
