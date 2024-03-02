@@ -107,6 +107,16 @@ The string we are going to use as URI is:
 ``` 
 As you can see, it copies right out of QGIS...
 
+\
+Now, it is time to go to our project, and start to code the operations. We go to our Myproject.py file. We recommend using Visual Studio Code, as it will give you typing hints etc.
+
+\
+From the boilerplate, the code is empty:
+
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode1.png"> 
+
+
+
 
 
 
