@@ -122,6 +122,9 @@ When it finishes, go to the folder that was specified as LogPath in the config, 
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/dryrun_log.png"> 
 
+\
+This is the basic format of the log file generated on each run. It validates the configuration, it examines the environment and operating system, and finally, it starts to executes the script - which is this case is empty.
+
 
 
 
