@@ -84,6 +84,18 @@ Now, the project is configuret to run the project file MyProject.py - and we wil
 
 
 ## Development
+For this tutorial, we will load data from a WFS service, reproject it, and store it on disk in a Geopackage.
+The WFS service that we are going to use, contains bus routes and stops - and we are interested in getting the bus stops out.
+The service comes in EPSG:25832.
+
+The service:
+```
+https://geofyn.admin.gc2.io/wfs/geofyn/fynbus/25832?
+```
+
+\
+In
+
 
 
 
