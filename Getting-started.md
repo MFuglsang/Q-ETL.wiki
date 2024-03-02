@@ -113,7 +113,7 @@ Now, it is time to go to our project, and start to code the operations. We go to
 \
 From the boilerplate, the code is empty:
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode1.png"> 
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode1.png" width="50%" height="50%"> 
 
 
 
