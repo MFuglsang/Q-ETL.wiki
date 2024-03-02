@@ -80,7 +80,7 @@ Fill out the file:
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/myproject_cmd3.png"> 
 
 \
-Now, the project is configuret to run the project file MyProject.py - and we will now turn our focus on developing our ETL model
+Now, the project is configured to run the project file MyProject.py - and we will now turn our focus on developing our ETL model
 
 
 ## Development
@@ -95,8 +95,8 @@ https://geofyn.admin.gc2.io/wfs/geofyn/fynbus/25832?
 The Typename we are lokking for, is Fynbus:stops
 
 \
-In order for it to work in our code, we need to turn it into a QGIS uri string. the simpelest way to do that, is to let QGIS load the layer for you, and extract the information.
-When the layer is loaded, go to the propperties of the layer, and select 'Information'- here the uri string can be copied:
+For it to work in our code, we need to turn it into a QGIS URI string. the simplest way to do that is to let QGIS load the layer for you and extract the information.
+When the layer is loaded, go to the properties of the layer, and select 'Information'- here the URI string can be copied:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/Fynbus_qgis.png"> 
 
@@ -108,7 +108,7 @@ The string we are going to use as URI is:
 As you can see, it copies right out of QGIS...
 
 \
-Now, it is time to go to our project, and start to code the operations. We go to our Myproject.py file. We recommend using Visual Studio Code, as it will give you typing hints etc.
+Now, it is time to go to our project and start to code the operations. We go to our Myproject.py file. We recommend using Visual Studio Code, as it will give you typing hints etc.
 
 \
 From the boilerplate, the code is empty:
@@ -116,15 +116,23 @@ From the boilerplate, the code is empty:
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode1.png" width="50%" height="50%"> 
 
 \
-We can try and run the code as it is, and verify that all configuration is correct, and see how that program executes.
+We can try and run the code as it is, verify that all configurations are correct, and see how that program executes.
 Go to the root folder of your project, and run the MyProject.cmd file. This will open a terminal window, which reports the execution progress.
 When it finishes, go to the folder that was specified as LogPath in the config, and locate the new log file from this run. It has the project name and timestamp in the filename.
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/dryrun_log.png"> 
 
 \
-This is the basic format of the log file generated on each run. It validates the configuration, it examines the environment and operating system, and finally, it starts to executes the script - which is this case is empty.
+This is the basic format of the log file generated on each run. It validates the configuration, examines the environment and operating system, and finally, it starts to execute the script - which in this case is empty.
+Now we have confirmed that the boilerplates and configuration of our project are valid, and we can build the code to manage the data.
 
+The process has three steps:
+
+    1. Load data
+    2. Reproject data
+    3. write data
+
+1. Load data
 
 
 
