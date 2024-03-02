@@ -98,7 +98,7 @@ The Typename we are lokking for, is Fynbus:stops
 In order for it to work in our code, we need to turn it into a QGIS uri string. the simpelest way to do that, is to let QGIS load the layer for you, and extract the information.
 When the layer is loaded, go to the propperties of the layer, and select 'Information'- here the uri string can be copied:
 
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/fynbus_qgis.png"> 
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/Fynbus_qgis.png"> 
 
 \
 The string we are going to use as URI is:
