@@ -156,6 +156,29 @@ writer.geopackage(reprojectedlayer,'Busstops','c:/temp/fynbus.gpkg',true)
 Now, the code looks like this:
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/vscode2.png"> 
 
+\
+Now, let's call our MyProject.cmd file, and wait for it to finish. It won't take long, the QGIS engine is super fast.
+When the job finishes, let go and inspect the log file that is created. The start parts are the same as all other runs, but the script part at the bottom is now different:
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/final_log.png"> 
+
+\
+As the log states, it reads a total of 4706 features from the source with the wfs reader. it channels these features through the reprojector worker - also returning the same 4706 features (which indicates no geometry problems). Finally, it writes the features to the Geopackage, and the job ends with success ❤️ 
+
+\
+To end this tutorial, let's just examine the output geopackage in QGIS:
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qgis_final.png"> 
+
+\
+As we can see, all is executed nicely. The name and layer of the geopackage are set, the EPSG code is set according to the reprojector, and the 4706 features are all present. 
+
+\
+This concludes this quickstart tutorial. The next step is to browse the wiki here, to find out which methods are available in Input_reader, Worker, and Output_Writer classes. 
+
+On behalf of the QGIS ETL team, Enjoy 😃 
+
+
+
+
 
 
 
