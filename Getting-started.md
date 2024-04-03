@@ -24,9 +24,9 @@ Open the settings.json file in a text editor, at you will see:
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/settings_template.png" width="50%" height="50%">
 
 \
-The first 5 elements are required - if they are not set correctly, the application will not run.
+The first 6 elements are required - if they are not set correctly, the application will not run.
 
-Qgs_PrefixPath and QGIS_Plugin_Path can be derived from the same location - the location of your QGIS installation. Depending how you have installed QGIS, this path may be placed in different locations. When you have found it, navigate to the plugin folder like this:
+Qgs_PrefixPath and QGIS_Plugin_Path can be derived from the same location - the location of your QGIS installation. Depending on how you have installed QGIS, this path may be placed in different locations. When you have found it, navigate to the plugin folder like this:
 
 <img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/quickstart/qgis settings.png"> 
 
