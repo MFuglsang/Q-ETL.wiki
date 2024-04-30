@@ -149,7 +149,7 @@ Finally, we will write our reprojected layer to a Geopackage file. For this, we 
 On the writer, we will call the 'geopackage' method, which takes four arguments: Layer to write, layername in the geopackage, the geopackage file to write to, and an option to overwrite the Geopackage.
 ```
 writer = Output_Writer
-writer.geopackage(reprojectedlayer,'Busstops','c:/temp/fynbus.gpkg',true)
+writer.geopackage(reprojectedlayer,'Busstops','c:/temp/fynbus.gpkg',True)
 ```
 
 \
