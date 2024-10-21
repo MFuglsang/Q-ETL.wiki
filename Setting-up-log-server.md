@@ -17,4 +17,10 @@ When this file is created, you are ready to install the server.
 Navigate to the server\bin folder:
 <br/><br/>
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server_bin.png" > 
+<br/><br/>
+Run install_service.cmd to install the windows service:
+<br/><br/>
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/install.png" > 
+
+
 
