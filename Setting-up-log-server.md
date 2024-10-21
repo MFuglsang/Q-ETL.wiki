@@ -14,6 +14,7 @@ To set up the server, make a compy of the template file, and call it server.cmd\
 It requires two elements: The path to python.exe - located in the QGIS install folder and the full path to the server.py file.\
 When this file is created, you are ready to install the server. 
 <br/><br/>
-Navigate to the server\bin folder\
+Navigate to the server\bin folder:
+<br/><br/>
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server_bin.png" > 
 
