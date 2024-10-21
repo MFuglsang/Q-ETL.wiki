@@ -35,7 +35,9 @@ When the server is running, the server can be accessed on localhost:3000. There 
 <br/><br/>
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/logfile.png" > 
 
-
+# Troubleshooting
+If you have problems starting the service, the configuration is wrong.
+It is a cmd file that runs the service - if you have spaces in your paths, put "" around the elements. 
 
 
 
