@@ -15,4 +15,4 @@ Welcome to the QGIS ETL Wiki.
 
 -------------------
 ## Misc
-1. Setting up the log server (https://github.com/MFuglsang/Q-ETL/wiki/Setting-up-log-server)
+1. [Setting up the log server] (https://github.com/MFuglsang/Q-ETL/wiki/Setting-up-log-server)
