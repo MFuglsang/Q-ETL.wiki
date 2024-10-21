@@ -5,4 +5,7 @@ This makes it possible to access job logs from remote locations, to verify that 
 
 ## Configuration
 The configuration of the logserver is in the server folder\
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server.png" > 
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server.png" > \
+</br>
+To set up the server, make a compy of the template file, and call it server.cmd\
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server_template.png" > 
