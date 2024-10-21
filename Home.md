@@ -12,3 +12,7 @@ Welcome to the QGIS ETL Wiki.
 4. Models
    1. [Models](https://github.com/MFuglsang/QGIS_ETL/wiki/Models)
 5. [Outputs](https://github.com/MFuglsang/QGIS_ETL/wiki/Outputs)
+
+-------------------
+## Misc
+1. Setting up the log server (https://github.com/MFuglsang/Q-ETL/wiki/Setting-up-log-server)
