@@ -25,6 +25,16 @@ Run install_service.cmd to install the windows service:
 The system will prompt for elevation, the install needs administrative privileges to run. If all goes well, the message will tell you that the service is installed. Now you can open Windows services, to locate the new service:
  <br/><br/>
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/service.png" > 
+ <br/><br/>
+The first time, the service must be started manually. Set startup to automatic, and it will start up with Windows after restart. 
+It is preferred to have a service account for running the service. It must have 'log on as service' privileges. 
+<br/><br/>
+When the server is running, the server can be accessed on localhost:3000. There you will see the contents of the log directory. If you click on a log file, it will be displayed for you.
+<br/><br/>
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/url.png" > 
+<br/><br/>
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/logfile.png" > 
+
 
 
 
