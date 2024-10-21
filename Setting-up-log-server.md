@@ -8,5 +8,10 @@ The configuration of the logserver is in the server folder\
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server.png" > \
 <br/><br/>
 To set up the server, make a compy of the template file, and call it server.cmd\
+
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/server_template.png" > 
+It requires two elements:
+* The path to python.exe - located in the QGIS install folder
+* The full path to the server.py file
 <br/><br/>
+
