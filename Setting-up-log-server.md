@@ -21,6 +21,11 @@ Navigate to the server\bin folder:
 Run install_service.cmd to install the windows service:
 <br/><br/>
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/install.png" > 
+<br/><br/>
+The system will prompt for elevation, the install needs administrative privileges to run. If all goes well, the message will tell you that the service is installed. Now you can open Windows services, to locate the new service:
+ <br/><br/>
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server/service.png" > 
+
 
 
 
