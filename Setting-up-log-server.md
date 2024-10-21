@@ -4,4 +4,5 @@ To enable remote access to logs, it is possible to configure a logfile server fr
 This makes it possible to access job logs from remote locations, to verify that jobs have run and completed without logging onto the server.
 
 ## Configuration
-
+The configuration of the logserver is in the server folder
+<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/server.png" width="100" height="21"> 
