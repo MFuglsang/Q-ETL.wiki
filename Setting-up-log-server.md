@@ -5,4 +5,4 @@ This makes it possible to access job logs from remote locations, to verify that 
 
 ## Configuration
 The configuration of the logserver is in the server folder
-<img src="https://github.com/MFuglsang/QGIS_ETL/blob/ressources/images/server.png" width="100" height="21"> 
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/server.png" width="100" height="21"> 
