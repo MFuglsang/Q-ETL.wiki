@@ -136,7 +136,7 @@ In order to not have database-credentials and users in directly in the jobs, the
 ### The target database
 In the settings.json, we have the database connection:
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_setting.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_settings.png" width="75%" height="75%">
 
 The name of the configuration is what we are going to use to write to the database.
 Now, in order to write to the database, we call the instance of our 'Output_Writer' class.
@@ -154,6 +154,20 @@ We can now again run the geofa cmd, and examine the output:
 # Examine the output.
 
 ## The data
+If we open the data in our database, we can examine the data. With a slight modification of the select script, we can see the data and out timestamp column:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_table.png" width="75%" height="75%">
+
+That looks good, how about in QGIS ?
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/result_data.png" width="75%" height="75%">
+
+We can see, that all our operations went well, the data was loaded, filtered and written to the database... Perfect!
 
 ## The logs
+
+In the final step, lets just examine the log file created.
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/final_log.png" width="75%" height="75%">
+
 
