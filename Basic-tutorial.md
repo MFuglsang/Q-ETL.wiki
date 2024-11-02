@@ -95,7 +95,13 @@ We open the tool dialog, and fill it out. We need municipality 330, so we build 
 
 To make sure our expression is correct, we can run the tool in QGIS, and examine the result. If everything looks ok, we can use the values from the QGIS tool in Q-ETL. In the bottom corner of the tool, is an 'Advanced' button. Click that, and we find the 'Copy as python command':
 
- <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/save_python.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/save_python.png" width="50%" height="50%">
+
+If we click that, the python code for running this tool with the values from the GUI is exporter.
+We paste that into a text editor to see what we get:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/python_code.png" width="50%" height="50%">
+
 
 
 ## Writing the data
