@@ -93,7 +93,9 @@ We open the tool dialog, and fill it out. We need municipality 330, so we build 
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_dialog2.png" width="75%" height="75%">
 
- 
+To make sure our expression is correct, we can run the tool in QGIS, and examine the result. If everything looks ok, we can use the values from the QGIS tool in Q-ETL. In the bottom corner of the tool, is an 'Advanced' button. Click that, and we find the 'Copy as python command':
+
+ <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/save_python.png" width="75%" height="75%">
 
 
 ## Writing the data
