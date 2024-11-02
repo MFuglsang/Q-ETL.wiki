@@ -27,3 +27,7 @@ When the filter is build, the data loads to QGIS, filters by municipality code:
 We examine the attributes of the layer. We want to create two layers based on the attribute 'TRAFIKTYPE' - one with the value 'BO_ARB', and one with the rest of the values.
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/attributes.png" width="50%" height="50%"> 
+
+Now we know everything we need to create our job - it's time to build our Q-ETL job.
+
+# Creating the job
