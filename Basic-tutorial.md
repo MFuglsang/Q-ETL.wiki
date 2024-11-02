@@ -53,7 +53,7 @@ To:
 
 `srsname='EPSG:25832' typename='fkg:fkg.t_5607_ladefacilitet' url='https://geofa.geodanmark.dk/ows/fkg/fkg'`
 
-We can see, that we have the spatial reference, the URI for the service, and our filter. That is perfect.
+We can see, that we have the spatial reference and the URI for the service. That is perfect.
 Our first setup step will be to put this in a WFS reader.
 
 We first load the three main classes that we need - reader, worker, and writer (See the documentation at XXX for descriptions)
