@@ -17,4 +17,6 @@ We are looking for the layer 'vw_mastra_noegletal_geo'
 
 Our municipality-code is '330' - we can use that to build a filter in QGIS, we don't want to load nationwide data, when we only need one municipality.
 The filter is constructed in the QGIS GUI:
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/filter.png" width="75%" height="75%"> 
+
 
