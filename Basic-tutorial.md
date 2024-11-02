@@ -64,7 +64,7 @@ Our first setup step will be to put this in a WFS reader.
 We first load the three main classes that we need - reader, worker, and writer (See the documentation at XXX for descriptions)
 The class instances can be named whatever you like, but here, we will go with simple names.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/classes.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/classes.png" width="30%" height="30%">
 
 Now, we can access our class instances. If we type 'reader' and add a dot, we are shown all the methods in the reader class.
 We need the WFS reader. You get what inputs the method needs, and a description directly in your IDE.
