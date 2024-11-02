@@ -69,7 +69,7 @@ The class instances can be named whatever you like, but here, we will go with si
 Now, we can access our class instances. If we type 'reader' and add a dot, we are shown all the methods in the reader class.
 We need the WFS reader. You get what inputs the method needs, and a description directly in your IDE.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/wfs_reader.png" width="50%" height="50%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/wfs_reader.png" width="75%" height="75%">
 
 
 ## Processing the data
