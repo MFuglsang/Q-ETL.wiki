@@ -6,27 +6,22 @@ You are working in a Danish municipality. The national road authority has a WFS 
 Therefor you set up a Q-ETL job, to gather the data, do processing, and save them to your database. This job will run nightly, ensuring that data is up to date every morning.
 
 ## Input service
-The service that we use as input, is from Vejdirektoratet in Denmark, from their 'Vejman' service:
+The service that we use as input, is from GeoFA, we are looking for charging stations for Elecctric cars.
+The service is:
 
-`https://vmgeoserver.vd.dk/geoserver/VD/wfs?service=WFS&version=1.0.0&request=GetCapabilities`
+`https://geofa.geodanmark.dk/ows/fkg/fkg`
 
 We load this as a WFS in QGIS, and examine the layers.
-We are looking for the layer 'vw_mastra_noegletal_geo'
+We are looking for the layer 'Ladefaciliteter'
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/Vejman.png" width="50%" height="50%"> 
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/geofa.png" width="50%" height="50%"> 
 
-Our municipality-code is '330' - we can use that to build a filter in QGIS, we don't want to load nationwide data, when we only need one municipality.
-The filter is constructed in the QGIS GUI:\
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/filter.png" width="50%" height="50%"> 
+We then load the data to QGIS:
 
-When the filter is build, the data loads to QGIS, filters by municipality code:
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/data.png" width="50%" height="50%"> 
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/input_data.png" width="50%" height="50%"> 
-
-We examine the attributes of the layer. We want to create two layers based on the attribute 'TRAFIKTYPE' - one with the value 'BO_ARB', and one with the rest of the values.
-
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/attributes.png" width="50%" height="50%"> 
+We get data for the entire country, but we only want one municipality. That's ok, we will filter that out later...
 
 Now we know everything we need to create our job - it's time to build our Q-ETL job.
 
@@ -52,11 +47,11 @@ We go to QGIS, and look at the properties of our layer:
 Here we can see the Source information of our WFS layer under 'Information' - we copy this line out of QGIS.
 This is all we need. However, there is a few elements we don't need, so we trim them away, going from :
 
-`pagingEnabled='default' preferCoordinatesForWfsT11='false' restrictToRequestBBOX='1' srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'`
+`pagingEnabled='default' preferCoordinatesForWfsT11='false' restrictToRequestBBOX='1' srsname='EPSG:25832' typename='fkg:fkg.t_5607_ladefacilitet' url='https://geofa.geodanmark.dk/ows/fkg/fkg'`
 
 To:
 
-`srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'``
+`srsname='EPSG:25832' typename='fkg:fkg.t_5607_ladefacilitet' url='https://geofa.geodanmark.dk/ows/fkg/fkg'`
 
 We can see, that we have the spatial reference, the URI for the service, and our filter. That is perfect.
 Our first setup step will be to put this in a WFS reader.
