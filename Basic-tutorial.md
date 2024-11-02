@@ -123,7 +123,7 @@ We can now see, that the extract by expression tool is running, and producing ou
 Now, we will just add a timestamp to the data, so that we know when we have acquired them.
 This is done with the addTimestamp worker.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/timestamp.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/timestamper.png" width="75%" height="75%">
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/timestamp_log.png" width="75%" height="75%">
 
 That means that we have processed the data, now we can write them to our database.
