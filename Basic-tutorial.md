@@ -31,3 +31,13 @@ We examine the attributes of the layer. We want to create two layers based on th
 Now we know everything we need to create our job - it's time to build our Q-ETL job.
 
 # Creating the job
+
+## Loading the data in Q-ETL
+
+## Processing the data
+
+## Writing the data
+
+### The target database
+
+
