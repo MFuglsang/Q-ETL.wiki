@@ -79,12 +79,17 @@ When we hit enter, the job runs. We get detailed logs in the window:
 
 As we can see, the job runs. it reads our WFS service, and then stops - there is nothing more to do in the job. But now, we have configured the WFS access to data, and can start processing it 
 
-
-
-
-
-
 ## Processing the data
+Now we have successfully loaded the data, now we can transform them. In this case, we need to filter the data, so that we only get our municipality.
+This is done by using workers.
+
+In this case, we need to filter by an expression, which is a tool from the QGIS processing toolbar. 
+Lets make it work there first, the same way we did with our WFS.
+Open the processing toolbox, and search for 'expression' - then we find our tool:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract.png" width="75%" height="75%">
+ 
+
 
 ## Writing the data
 
