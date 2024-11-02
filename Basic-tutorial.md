@@ -162,12 +162,15 @@ That looks good, how about in QGIS ?
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/result_data.png" width="75%" height="75%">
 
-We can see, that all our operations went well, the data was loaded, filtered and written to the database... Perfect!
-
 ## The logs
 
-In the final step, lets just examine the log file created.
+In the final step, let's just examine the log file created.
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/final_log.png" width="100%" height="100%">
 
+We can see, that all our operations went well, the data was loaded, filtered and written to the database... Perfect!
 
+# What's next
+
+The job is ready, at can be scheduled using windows task scheduler. Select a time where you want the job to run, and point the scheduler to geofa.cmd. 
+Then data will automatically flow into your database at night, while you have sweet dreams about all the ETL money you are saving by using Q-ETL :-) 
