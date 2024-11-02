@@ -40,4 +40,5 @@ Now we know everything we need to create our job - it's time to build our Q-ETL 
 
 ### The target database
 
+# Examine the output data
 
