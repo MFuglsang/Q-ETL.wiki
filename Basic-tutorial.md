@@ -21,6 +21,7 @@ The filter is constructed in the QGIS GUI:\
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/filter.png" width="50%" height="50%"> 
 
 When the filter is build, the data loads to QGIS, filters by municipality code:
+
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/input_data.png" width="50%" height="50%"> 
 
 We examine the attributes of the layer. We want to create two layers based on the attribute 'TRAFIKTYPE' - one with the value 'BO_ARB', and one with the rest of the values.
