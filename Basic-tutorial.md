@@ -100,7 +100,22 @@ To make sure our expression is correct, we can run the tool in QGIS, and examine
 If we click that, the python code for running this tool with the values from the GUI is exporter.
 We paste that into a text editor to see what we get:
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/python_code.png" width="50%" height="50%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/python_code.png" width="75%" height="75%">
+
+In the expression parameter, we get the exact python-formatted expression that we need:
+
+`'EXPRESSION':' "beliggenhedskommune" = 330'`
+
+That we can use to configure our worker in Q-ETL.
+We use a method from the workers class - in this case the ExtractByExpression method (Notice the same naming as in QGIS)
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_worker.png" width="75%" height="75%">
+
+We then take our expression, and configure the tool. We add the output layer to a new variable:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_worker_configured.png" width="75%" height="75%">
+
+
 
 
 
