@@ -59,12 +59,17 @@ To:
 srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'`
 
 We can see, that we have the spatial reference, the URI for the service, and our filter. That is perfect.
-Our first setup step, will be to put this in a WFS reader.
+Our first setup step will be to put this in a WFS reader.
 
-We first load our three main classes that we need - reader, worker and writer (See the documentation at XXX for descriptions)
+We first load the three main classes that we need - reader, worker, and writer (See the documentation at XXX for descriptions)
+The class instances can be named whatever you like, but here, we will go with simple names.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/classes.png" width="50%" height="50%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/classes.png" width="75%" height="75%">
 
+Now, we can access our class instances. If we type 'reader' and add a dot, we are shown all the methods in the reader class.
+We need the WFS reader. You get what inputs the method needs, and a description directly in your IDE.
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/wfs_reader.png" width="50%" height="50%">
 
 
 ## Processing the data
