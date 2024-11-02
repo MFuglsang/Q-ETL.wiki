@@ -87,7 +87,12 @@ In this case, we need to filter by an expression, which is a tool from the QGIS 
 Lets make it work there first, the same way we did with our WFS.
 Open the processing toolbox, and search for 'expression' - then we find our tool:
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_dialog.png" width="75%" height="75%">
+
+We open the tool dialog, and fill it out. We need municipality 330, so we build an expression with that value:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_dialog2.png" width="75%" height="75%">
+
  
 
 
