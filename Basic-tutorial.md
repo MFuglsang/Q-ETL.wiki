@@ -20,4 +20,6 @@ The filter is constructed in the QGIS GUI:\
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/filter.png" width="75%" height="75%"> 
 
+When the filter is build, the data loads to QGIS, filters by municipality code:
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/input_data.png" width="75%" height="75%"> 
 
