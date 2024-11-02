@@ -53,7 +53,6 @@ To:
 
 `srsname='EPSG:25832' typename='fkg:fkg.t_5607_ladefacilitet' url='https://geofa.geodanmark.dk/ows/fkg/fkg'`
 
-We can see, that we have the spatial reference and the URI for the service. That is perfect.
 Our first setup step will be to put this in a WFS reader.
 
 We first load the three main classes that we need - reader, worker, and writer (See the documentation at XXX for descriptions)
@@ -70,13 +69,13 @@ We create a python variable, let's call it wfs_layer. We set the variable to the
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/wfs_reader_configured.png" width="75%" height="75%">
 
-Now, the reader is configured, and we can test it out. We go to a terminal, and run the mastra.cmd file:
+Now, the reader is configured, and we can test it out. We go to a terminal, and run the geofa.cmd file:
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/terminal.png" width="75%" height="75%">
 
 When we hit enter, the job runs. We get detailed logs in the window:
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/terminal_log.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/cmd_log.png" width="75%" height="75%">
 
 As we can see, the job runs. it reads our WFS service, and then stops - there is nothing more to do in the job. But now, we have configured the WFS access to data, and can start processing it 
 
