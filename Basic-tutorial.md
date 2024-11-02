@@ -34,6 +34,8 @@ Now we know everything we need to create our job - it's time to build our Q-ETL 
 
 ## Loading the data in Q-ETL
 
+`pagingEnabled='default' preferCoordinatesForWfsT11='false' restrictToRequestBBOX='1' srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'`
+
 ## Processing the data
 
 ## Writing the data
