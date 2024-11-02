@@ -39,13 +39,33 @@ Next, we go to the python folder. Here we will find the boilerplate.py. In the s
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/pythonfile.png" width="50%" height="50%">
 
-This is the file we are going to start working in right now.
-
+This is the file we are going to start working in right now, the project is ready to go. If you run mastra.cmd, the job will execute, but nothing will happen, since we have no processingin mastra.py
  
-
 ## Loading the data in Q-ETL
 
+In other ETL tools, loading WFS data can be complicated. That is not the case in Q-ETL, where QGIS does all the work for us. Since we have loaded the data in QGIS in the start of this guide, we know that QGIS can handle it well, and is able to read the data.
+
+We go to QGIS, and look at the properties of our layer:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/wfs_properties.png" width="50%" height="50%">
+
+Here we can see the Source information of our WFS layer under 'Information' - we copy this line out of QGIS.
+This is all we need. However, there is a few elements we don't need, so we trim them away, going from :
+
 `pagingEnabled='default' preferCoordinatesForWfsT11='false' restrictToRequestBBOX='1' srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'`
+
+To:
+
+srsname='EPSG:4326' typename='VD:MASTRA_NOEGLETAL_GEO' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs' url='https://vmgeoserver.vd.dk/geoserver/VD/wfs?version=1.0.0' version='auto' sql=SELECT * FROM MASTRA_NOEGLETAL_GEO WHERE MASTRA_NOEGLETAL_GEO.KOMMUNE = '330'`
+
+We can see, that we have the spatial reference, the URI for the service, and our filter. That is perfect.
+Our first setup step, will be to put this in a WFS reader.
+
+We first load our three main classes that we need - reader, worker and writer (See the documentation at XXX for descriptions)
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/classes.png" width="50%" height="50%">
+
+
 
 ## Processing the data
 
