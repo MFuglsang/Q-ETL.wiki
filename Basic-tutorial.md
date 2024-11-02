@@ -28,7 +28,7 @@ Now we know everything we need to create our job - it's time to build our Q-ETL 
 # Creating the job
 Navigate to the Q-ETL folder. In the root, you will have boilerplate.cmd. We make a copy this file, and call it mastra.cmd (Name by the data source, however it can be called whatever you want). Fill in the paths required.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/cmd.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/cmd.png" width="100%" height="100%">
 
 Next, we go to the python folder. Here we will find the boilerplate.py. In the same way, we make a copy of it, named masta.py
 
