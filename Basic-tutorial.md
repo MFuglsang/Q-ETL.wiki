@@ -15,8 +15,7 @@ We load this as a WFS in QGIS, and examine the layers.
 We are looking for the layer 'Ladefaciliteter'
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/geofa.png" width="50%" height="50%"> 
-
-
+<br/>
 We then load the data to QGIS:
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/data.png" width="50%" height="50%"> 
