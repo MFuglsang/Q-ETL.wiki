@@ -7,4 +7,9 @@ Therefor you set up a Q-ETL job, to gather the data, do processing, and save the
 
 ## Input service
 The service that we use as input, is from Vejdirektoratet in Denmark, from their 'Vejman' service:
+
 `https://vmgeoserver.vd.dk/geoserver/VD/wfs?service=WFS&version=1.0.0&request=GetCapabilities`
+
+We load this as a WFS in QGIS, and examine the layers.
+We are looking for the layer 'vm_vintervedligehold'
+
