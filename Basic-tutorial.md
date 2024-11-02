@@ -168,6 +168,6 @@ We can see, that all our operations went well, the data was loaded, filtered and
 
 In the final step, lets just examine the log file created.
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/final_log.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/final_log.png" width="100%" height="100%">
 
 
