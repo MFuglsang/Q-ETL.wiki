@@ -134,6 +134,22 @@ In this tutorial, we are going to write the data to a Postgres/PostGIS database.
 In order to not have database-credentials and users in directly in the jobs, these are maintained in the configuration.json file. 
 
 ### The target database
+In the settings.json, we have the database connection:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_setting.png" width="75%" height="75%">
+
+The name of the configuration is what we are going to use to write to the database.
+Now, in order to write to the database, we call the instance of our 'Output_Writer' class.
+Here we select the postgis writer, and fill in the parameters:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/writer.png" width="75%" height="75%">
+
+When that is done, our script is ready. The full code is now:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/final_code.png" width="75%" height="75%">
+We can now again run the geofa cmd, and examine the output:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/writer_log.png" width="75%" height="75%">
 
 # Examine the output.
 
