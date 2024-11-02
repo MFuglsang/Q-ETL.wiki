@@ -136,7 +136,7 @@ In order to not have database-credentials and users in directly in the jobs, the
 ### The target database
 In the settings.json, we have the database connection:
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_settings.png" width="75%" height="75%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/database_settings.png" width="35%" height="35%">
 
 The name of the configuration is what we are going to use to write to the database.
 Now, in order to write to the database, we call the instance of our 'Output_Writer' class.
