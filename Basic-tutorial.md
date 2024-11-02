@@ -123,8 +123,9 @@ We can now see, that the extract by expression tool is running, and producing ou
 That means that we have processed the data, now we can write them to our database.
 
 
-
 ## Writing the data
+In this tutorial, we are going to write the data to a Postgres/PostGIS database.
+In order to not have database-credentials and users in directly in the jobs, these are maintained in the configuration.json file. 
 
 ### The target database
 
