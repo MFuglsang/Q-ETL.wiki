@@ -11,10 +11,10 @@ The service that we use as input, is from Vejdirektoratet in Denmark, from their
 `https://vmgeoserver.vd.dk/geoserver/VD/wfs?service=WFS&version=1.0.0&request=GetCapabilities`
 
 We load this as a WFS in QGIS, and examine the layers.
-We are looking for the layer 'vw_mastra_noegletal'
+We are looking for the layer 'vw_mastra_noegletal_geo'
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/Vejman.png" width="75%" height="75%"> 
 
-Our municipality-code is '0330' - we can use that to build a filter in QGIS, we don't want to load nationwide data, when we only need one municipality.
+Our municipality-code is '330' - we can use that to build a filter in QGIS, we don't want to load nationwide data, when we only need one municipality.
 The filter is constructed in the QGIS GUI:
 
