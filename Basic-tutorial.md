@@ -13,3 +13,5 @@ The service that we use as input, is from Vejdirektoratet in Denmark, from their
 We load this as a WFS in QGIS, and examine the layers.
 We are looking for the layer 'vm_vintervedligehold'
 
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/images/tutorial/Vejman.png" width="75%" height="75%"> 
+
