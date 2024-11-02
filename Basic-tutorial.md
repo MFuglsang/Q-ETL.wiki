@@ -4,3 +4,7 @@ We expect you to have completed the [Getting started](https://github.com/MFuglsa
 
 You are working in a Danish municipality. The national road authority has a WFS service with road data that you use. However, the WFS data is critical for your road department, so you can't rely completely on the service. Furthermore, the data needs slight refinements before they are useable in your context.
 Therefor you set up a Q-ETL job, to gather the data, do processing, and save them to your database. This job will run nightly, ensuring that data is up to date every morning.
+
+## Input service
+The service that we use as input, is from Vejdirektoratet in Denmark, from their 'Vejman' service:
+`https://vmgeoserver.vd.dk/geoserver/VD/wfs?service=WFS&version=1.0.0&request=GetCapabilities`
