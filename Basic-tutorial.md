@@ -111,9 +111,13 @@ We use a method from the workers class - in this case the ExtractByExpression me
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_worker.png" width="75%" height="75%">
 
-We then take our expression, and configure the tool. We add the output layer to a new variable:
+We then take our expression, and configure the tool. The input-layer is the output from the WFS reader.We add the output layer to a new variable:
 
 <img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_worker_configured.png" width="75%" height="75%">
+
+Now, we can run the geofa.cmd again, and see what happens in the logfile:
+
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/extract_log.png" width="75%" height="75%">
 
 
 
