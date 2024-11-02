@@ -32,7 +32,7 @@ Navigate to the Q-ETL folder. In the root, you will have boilerplate.cmd. We mak
 
 Next, we go to the python folder. Here we will find the boilerplate.py. In the same way, we make a copy of it, named masta.py
 
-<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/pythonfile.png" width="100%" height="100%">
+<img src="https://github.com/MFuglsang/Q-ETL/blob/ressources/tutorial/python.png" width="100%" height="100%">
 
 This is the file we are going to start working in right now, the project is ready to go. If you run mastra.cmd, the job will execute, but nothing will happen, since we have no processingin mastra.py
  
